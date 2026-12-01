@@ -1,7 +1,8 @@
 ---
 layout: post
-published: true
-sitemap: true
+published: false
+sitemap: false
+shadow: true
 lang_key: dspy-gepa-vs-miprov2
 title: "DSPy, Explained for Backend Engineers: Signatures, Optimizers, and GEPA vs MIPROv2"
 date: 2026-11-14

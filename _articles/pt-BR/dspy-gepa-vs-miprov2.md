@@ -1,7 +1,8 @@
 ---
 layout: post
-published: true
-sitemap: true
+published: false
+sitemap: false
+shadow: true
 lang: pt-BR
 lang_key: dspy-gepa-vs-miprov2
 permalink: /pt-BR/2026/11/14/dspy-gepa-vs-miprov2/

@@ -1,7 +1,8 @@
 ---
 layout: post
-published: true
-sitemap: true
+published: false
+sitemap: false
+shadow: true
 title: "How to use Harness² in Python: a recursive agent harnessing demo"
 date: 2026-10-22
 tags: [harness2, python, tutorial]
