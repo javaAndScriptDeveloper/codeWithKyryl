@@ -1,7 +1,8 @@
 ---
 layout: post
-published: true
-sitemap: true
+published: false
+sitemap: false
+shadow: true
 title: "Caveman, graphify, Serena: do token savers cut Claude Code cost? A 90-run benchmark"
 date: 2026-12-15
 tags: [claude-code, llm, ai-agents, benchmark]
