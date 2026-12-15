@@ -1,6 +1,6 @@
 ---
 layout: post
-published: false
+published: true
 sitemap: true
 title: "Caveman, graphify, Serena: do token savers cut Claude Code cost? A 90-run benchmark"
 date: 2026-12-15
@@ -122,7 +122,7 @@ Split by task type, summed over all three repeats:
 | caveman-skill | $2.08 | $2.53 |
 | serena | $2.22 | $2.73 |
 
-Per-task medians with tokens and turns are in [`results/summary.md`](https://github.com/javaAndScriptDeveloper/tokenReductionTechniques/blob/main/results/summary.md).
+Per-task medians with tokens and turns are in [`results/summary.md`](https://github.com/javaAndScriptDeveloper/tokenReductionTechniques/blob/master/results/summary.md).
 
 ## Why did Serena cost more?
 
